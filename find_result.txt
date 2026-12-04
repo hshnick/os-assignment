@@ -1,0 +1,4 @@
+/home/hshjo/os-assignment/logs/app.log
+/home/hshjo/os-assignment/logs/error.log
+/home/hshjo/os-assignment/logs/old_logs/app_old.log
+3
