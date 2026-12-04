@@ -1,0 +1,6 @@
+=== 권한 변경 이력 ===
+대상 파일: private.sh
+변경 내용: 644 -> 500(-r-x------)
+변경 후 권한:
+-r-x------ 1 hshjo hshjo 29 Dec  4 23:09 private.sh
+변경 시각: Fri Dec  4 23:18:26 KST 2026
